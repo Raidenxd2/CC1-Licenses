@@ -1,0 +1,4 @@
+Custom Unity packages used:
+Performance testing API: https://github.com/Raidenxd2/com.unity.test-framework.performance_empty
+Scriptable Render Pipeline Core: https://github.com/Raidenxd2/com.unity.render-pipelines.core.git#6000.3.0f1
+Universal Render Pipeline: https://github.com/Raidenxd2/com.unity.render-pipelines.universal.git#6000.3.0f1
